@@ -1,0 +1,17 @@
+{
+  "models": [
+    "CGAN",
+    "TabularGAN",
+    "WGAN-GP",
+    "CVAE"
+  ],
+  "replacement_model": "CVAE",
+  "epochs": 1,
+  "sample_size": 512,
+  "files": [
+    "cgan_generator.pt",
+    "cvae_generator.pt",
+    "tabulargan_generator.pt",
+    "wgangp_generator.pt"
+  ]
+}
